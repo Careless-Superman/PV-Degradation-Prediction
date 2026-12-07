@@ -12,9 +12,9 @@ This project estimates the power loss of a photovoltaic (PV) module from electro
 
 because I am poor, the demo is hosted on Render's free tier, so the first visit after inactivity may take a minute or longer to load, please be patient.
 
-- **Predict from images:** Upload two original EL images of the same module, taken at approximately 80% and 20% of its short-circuit current (Isc), or click **Run supplied sample TIFFs** to try the included example.
+How to use: upload two original EL images of the same module, taken at approximately 80% and 20% of its short-circuit current (Isc), or click **Run supplied sample TIFFs** to try the included example.
 
-The supplied TIFF example is from the training dataset and demonstrates functionality, not independent prediction accuracy. The app trains its model at startup.
+The supplied TIFF examples are chosen at random from the training dataset from Sandia.
 
 ## Dataset and results
 
