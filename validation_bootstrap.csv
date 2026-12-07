@@ -1,0 +1,13 @@
+subset,scheme,model,reference,difference_pp,low_95,high_95
+All post-reference,Unseen module models,Module EL RF,Metadata RF,0.20059449985109445,-0.15090682461839153,0.49169370818906405
+All post-reference,Unseen module models,Combined RF,Metadata RF,0.041693692478119375,-0.23796929983906193,0.283249575821334
+All post-reference,Unseen module models,Hybrid EL Ridge100,Metadata RF,0.06372042416934197,-0.19943179218427887,0.30660713495326136
+All post-reference,Unseen physical modules,Module EL RF,Metadata RF,0.30393388504159075,0.23283778288676935,0.37309288884561226
+All post-reference,Unseen physical modules,Combined RF,Metadata RF,0.09438116684434548,0.04087922159676878,0.14843971737461986
+All post-reference,Unseen physical modules,Hybrid EL Ridge100,Metadata RF,-0.0034686101524669085,-0.022210136787153688,0.014674815757908338
+Matched,Unseen module models,Module EL RF,Metadata RF,-0.2303976129861613,-0.6460403741430829,0.10192497062455486
+Matched,Unseen module models,Combined RF,Metadata RF,-0.1527126570869178,-0.5979001554720488,0.16192037190476632
+Matched,Unseen module models,Hybrid EL Ridge100,Metadata RF,-0.0069820281886986465,-0.10212719307823846,0.09163716634773014
+Matched,Unseen physical modules,Module EL RF,Metadata RF,0.16251801677315073,0.10139532825058585,0.22588466534419022
+Matched,Unseen physical modules,Combined RF,Metadata RF,0.10394238187327533,0.05488825949574931,0.15507581384171587
+Matched,Unseen physical modules,Hybrid EL Ridge100,Metadata RF,0.0015483179468683947,-0.011678959408261193,0.01480339585967235

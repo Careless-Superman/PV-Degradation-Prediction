@@ -1,0 +1,9 @@
+feature,positive_folds,MAE_increase_pp
+cell_neighbor_mean,5,0.32579470986303455
+cell_rel_std,4,0.1345053792523697
+cell_within_range_p90,5,0.08628424694805378
+cell_within_dark_p90,5,0.07649164489474508
+cell_rel_p10,5,0.014948733361490914
+cell_dark_frac_80,5,0.010833064598640474
+cell_coarse_dark_max,2,0.009263800587661537
+cell_worst3_mean,4,0.00624535850774058

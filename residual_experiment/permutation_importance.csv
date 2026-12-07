@@ -1,0 +1,33 @@
+model,feature_family,positive_folds,MAE_increase_pp
+EL only RF,dark_fraction_50,5,0.17506671300093998
+EL only RF,local_residual_std,5,0.11071387291099459
+EL only RF,local_dark_fraction,5,0.07839503147356681
+EL only RF,rel_iqr,5,0.05823560262152552
+EL only RF,block_std,4,0.04994975181581303
+EL only RF,rel_p10,5,0.02761350320775191
+EL only RF,rel_std,3,0.003966962054305588
+EL only RF,dark_block_fraction_80,4,0.003547826637254996
+Hybrid RF,local_dark_fraction,5,0.030429537922511872
+Hybrid RF,dark_block_fraction_80,4,0.012203811980923416
+Hybrid RF,rel_p10,5,0.009465383307178304
+Hybrid RF,local_residual_std,4,0.005727259349488628
+Hybrid RF,dark_fraction_50,4,0.0037874269401517004
+Hybrid RF,rel_std,2,-0.002725616195479023
+Hybrid RF,block_std,3,-0.0032189574268286026
+Hybrid RF,rel_iqr,0,-0.007825851552354761
+Hybrid Ridge 10,rel_std,5,0.09502365259049929
+Hybrid Ridge 10,rel_iqr,5,0.06781181693017434
+Hybrid Ridge 10,dark_fraction_50,3,0.03548998065498999
+Hybrid Ridge 10,block_std,5,0.02309698926605746
+Hybrid Ridge 10,rel_p10,5,0.014116806658276174
+Hybrid Ridge 10,local_dark_fraction,4,0.011629868383143458
+Hybrid Ridge 10,dark_block_fraction_80,3,0.009952422140397816
+Hybrid Ridge 10,local_residual_std,4,0.007299601742523366
+Hybrid Ridge 100,rel_std,3,0.00548097979050722
+Hybrid Ridge 100,local_dark_fraction,2,0.0042665538821009645
+Hybrid Ridge 100,block_std,3,0.003676466038147916
+Hybrid Ridge 100,dark_fraction_50,3,0.0028619202407950293
+Hybrid Ridge 100,local_residual_std,3,0.002022328996073171
+Hybrid Ridge 100,rel_iqr,1,-0.0005158637560133256
+Hybrid Ridge 100,dark_block_fraction_80,3,-0.0006505016815278559
+Hybrid Ridge 100,rel_p10,1,-0.0017052515115698896

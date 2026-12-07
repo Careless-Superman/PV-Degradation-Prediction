@@ -1,0 +1,11 @@
+Loaded as API: http://127.0.0.1:17861/
+Example endpoint: ### Estimated apparent power loss: 0.573%
+Primary grouped CV: MAE 0.604 percentage points; R² 0.502. This is not an individual prediction interval. Negative estimates indicate apparent power gain relative to reference.
+
+No automated screening flags; visually check both crop previews.
+Upload endpoint: ### Estimated apparent power loss: 0.573%
+Primary grouped CV: MAE 0.604 percentage points; R² 0.502. This is not an individual prediction interval. Negative estimates indicate apparent power gain relative to reference.
+
+No automated screening flags; visually check both crop previews.
+Held-out endpoint: Validation fold 3. This prediction was generated without training on this physical module. Module design may be represented in training.
+HTTP TESTS PASSED

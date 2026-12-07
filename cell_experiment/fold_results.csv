@@ -1,0 +1,81 @@
+subset,fold,model,MAE_pp
+Primary all,1,Metadata RF,0.3482539928437984
+Primary all,1,Module EL RF,0.4726886560267814
+Primary all,1,Cell EL RF,0.6809814061752624
+Primary all,1,Module + cell EL RF,0.5810560045584344
+Primary all,1,Metadata + cell RF,0.5988830048161172
+Primary all,1,Metadata + both EL RF,0.5303883172939746
+Primary all,1,Hybrid cell Ridge 100,0.3798369344047271
+Primary all,1,Hybrid both Ridge 100,0.38201244500100057
+Primary all,2,Metadata RF,0.5745747548866869
+Primary all,2,Module EL RF,0.6424157859569736
+Primary all,2,Cell EL RF,0.7532450431140358
+Primary all,2,Module + cell EL RF,0.65097456047199
+Primary all,2,Metadata + cell RF,0.6095703890476816
+Primary all,2,Metadata + both EL RF,0.5929513451352464
+Primary all,2,Hybrid cell Ridge 100,0.5687126808274011
+Primary all,2,Hybrid both Ridge 100,0.5620220634627038
+Primary all,3,Metadata RF,0.4826964216561611
+Primary all,3,Module EL RF,0.6539752555604343
+Primary all,3,Cell EL RF,0.6890732317903585
+Primary all,3,Module + cell EL RF,0.5870658018461008
+Primary all,3,Metadata + cell RF,0.5333073366418547
+Primary all,3,Metadata + both EL RF,0.5793211187713999
+Primary all,3,Hybrid cell Ridge 100,0.4748146533396257
+Primary all,3,Hybrid both Ridge 100,0.46710317825921205
+Primary all,4,Metadata RF,0.38707055912158145
+Primary all,4,Module EL RF,0.631995875725355
+Primary all,4,Cell EL RF,0.6876137974039132
+Primary all,4,Module + cell EL RF,0.6223870862775424
+Primary all,4,Metadata + cell RF,0.5155144282643491
+Primary all,4,Metadata + both EL RF,0.5630045314666686
+Primary all,4,Hybrid cell Ridge 100,0.41730690998056946
+Primary all,4,Hybrid both Ridge 100,0.4207449669611911
+Primary all,5,Metadata RF,0.4120662462078146
+Primary all,5,Module EL RF,0.6175650261046937
+Primary all,5,Cell EL RF,0.6543312255779413
+Primary all,5,Module + cell EL RF,0.5465581517413188
+Primary all,5,Metadata + cell RF,0.5243011320837436
+Primary all,5,Metadata + both EL RF,0.5066090563387035
+Primary all,5,Hybrid cell Ridge 100,0.5948770998445283
+Primary all,5,Hybrid both Ridge 100,0.615514357681212
+Strict QC,1,Metadata RF,0.34038899981153786
+Strict QC,1,Module EL RF,0.5120022072908452
+Strict QC,1,Cell EL RF,0.5613575263211991
+Strict QC,1,Module + cell EL RF,0.5137317063109679
+Strict QC,1,Metadata + cell RF,0.4923309270130097
+Strict QC,1,Metadata + both EL RF,0.510002584879062
+Strict QC,1,Hybrid cell Ridge 100,0.3481298673818804
+Strict QC,1,Hybrid both Ridge 100,0.363108567201314
+Strict QC,2,Metadata RF,0.3537376793357681
+Strict QC,2,Module EL RF,0.5853118495001524
+Strict QC,2,Cell EL RF,0.5667424219864903
+Strict QC,2,Module + cell EL RF,0.5216959245669288
+Strict QC,2,Metadata + cell RF,0.49347430090341515
+Strict QC,2,Metadata + both EL RF,0.4978771081254148
+Strict QC,2,Hybrid cell Ridge 100,0.3582732362081583
+Strict QC,2,Hybrid both Ridge 100,0.3601811124804098
+Strict QC,3,Metadata RF,0.2992508965921353
+Strict QC,3,Module EL RF,0.45221327810438944
+Strict QC,3,Cell EL RF,0.549989382849519
+Strict QC,3,Module + cell EL RF,0.47710781522572077
+Strict QC,3,Metadata + cell RF,0.4694293194074862
+Strict QC,3,Metadata + both EL RF,0.4615074037093706
+Strict QC,3,Hybrid cell Ridge 100,0.305269540231009
+Strict QC,3,Hybrid both Ridge 100,0.305287585078531
+Strict QC,4,Metadata RF,0.38387352051700496
+Strict QC,4,Module EL RF,0.5750709082743365
+Strict QC,4,Cell EL RF,0.5520813495506389
+Strict QC,4,Module + cell EL RF,0.5093941025782035
+Strict QC,4,Metadata + cell RF,0.4684185399722544
+Strict QC,4,Metadata + both EL RF,0.5221340691236923
+Strict QC,4,Hybrid cell Ridge 100,0.41752407158476895
+Strict QC,4,Hybrid both Ridge 100,0.4254722170952954
+Strict QC,5,Metadata RF,0.5121368404992414
+Strict QC,5,Module EL RF,0.7101872038891555
+Strict QC,5,Cell EL RF,0.6320939471244985
+Strict QC,5,Module + cell EL RF,0.7230789800840721
+Strict QC,5,Metadata + cell RF,0.5742112361925253
+Strict QC,5,Metadata + both EL RF,0.6950832243500068
+Strict QC,5,Hybrid cell Ridge 100,0.5254007380328035
+Strict QC,5,Hybrid both Ridge 100,0.5306463900528293

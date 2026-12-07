@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pv-el-degradation
+    runtime: python
+    plan: free
+    rootDir: demo
+    buildCommand: pip install --no-cache-dir -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: OPENBLAS_NUM_THREADS
+        value: '1'
+      - key: OMP_NUM_THREADS
+        value: '1'

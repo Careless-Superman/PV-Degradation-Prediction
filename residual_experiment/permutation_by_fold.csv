@@ -1,0 +1,161 @@
+model,fold,feature_family,n_test,MAE_increase_pp
+EL only RF,1,rel_std,47,0.005504935644386005
+EL only RF,1,rel_p10,47,0.015838584796427482
+EL only RF,1,rel_iqr,47,0.0561908568283937
+EL only RF,1,dark_fraction_50,47,0.22918199637275394
+EL only RF,1,block_std,47,0.056992523687506555
+EL only RF,1,dark_block_fraction_80,47,0.010591483830465868
+EL only RF,1,local_residual_std,47,0.15483048853303105
+EL only RF,1,local_dark_fraction,47,0.06709389832151698
+Hybrid Ridge 10,1,rel_std,47,0.11702814116231805
+Hybrid Ridge 10,1,rel_p10,47,0.012054450416332602
+Hybrid Ridge 10,1,rel_iqr,47,0.12098739067432326
+Hybrid Ridge 10,1,dark_fraction_50,47,0.15405362795371214
+Hybrid Ridge 10,1,block_std,47,0.01642029630688914
+Hybrid Ridge 10,1,dark_block_fraction_80,47,-0.016735004641170746
+Hybrid Ridge 10,1,local_residual_std,47,-0.0012095598938326527
+Hybrid Ridge 10,1,local_dark_fraction,47,-0.0036277873933521013
+Hybrid Ridge 100,1,rel_std,47,-0.00746472818759842
+Hybrid Ridge 100,1,rel_p10,47,-8.523349561878613e-05
+Hybrid Ridge 100,1,rel_iqr,47,0.004719368905123526
+Hybrid Ridge 100,1,dark_fraction_50,47,0.02091891181760675
+Hybrid Ridge 100,1,block_std,47,-0.01073240991515776
+Hybrid Ridge 100,1,dark_block_fraction_80,47,0.001092736818240042
+Hybrid Ridge 100,1,local_residual_std,47,-0.004395311268676476
+Hybrid Ridge 100,1,local_dark_fraction,47,-0.001965146493942624
+Hybrid RF,1,rel_std,47,-0.020050553517372338
+Hybrid RF,1,rel_p10,47,0.016374796710579294
+Hybrid RF,1,rel_iqr,47,-0.02079508501208928
+Hybrid RF,1,dark_fraction_50,47,0.0051108493506714925
+Hybrid RF,1,block_std,47,0.004529245049839606
+Hybrid RF,1,dark_block_fraction_80,47,0.004718158549710236
+Hybrid RF,1,local_residual_std,47,0.015641051530760994
+Hybrid RF,1,local_dark_fraction,47,0.01736814686121097
+EL only RF,2,rel_std,47,-0.0013278358029986947
+EL only RF,2,rel_p10,47,0.010965075739975377
+EL only RF,2,rel_iqr,47,0.05329611703768655
+EL only RF,2,dark_fraction_50,47,0.2370262709105036
+EL only RF,2,block_std,47,0.009451386668161393
+EL only RF,2,dark_block_fraction_80,47,0.00631943645615364
+EL only RF,2,local_residual_std,47,0.09904693472657104
+EL only RF,2,local_dark_fraction,47,0.059421807190604164
+Hybrid Ridge 10,2,rel_std,47,0.010270442961863649
+Hybrid Ridge 10,2,rel_p10,47,0.006591056443892004
+Hybrid Ridge 10,2,rel_iqr,47,0.006370561776396472
+Hybrid Ridge 10,2,dark_fraction_50,47,0.018811653838905068
+Hybrid Ridge 10,2,block_std,47,0.03553333074154019
+Hybrid Ridge 10,2,dark_block_fraction_80,47,0.008264981411632885
+Hybrid Ridge 10,2,local_residual_std,47,0.0027592033117721515
+Hybrid Ridge 10,2,local_dark_fraction,47,0.0021910026129912247
+Hybrid Ridge 100,2,rel_std,47,-0.003587838456897613
+Hybrid Ridge 100,2,rel_p10,47,0.0006142924573398073
+Hybrid Ridge 100,2,rel_iqr,47,-0.002406213510668692
+Hybrid Ridge 100,2,dark_fraction_50,47,0.002124527019875616
+Hybrid Ridge 100,2,block_std,47,0.01164218230300601
+Hybrid Ridge 100,2,dark_block_fraction_80,47,0.0022069493874068147
+Hybrid Ridge 100,2,local_residual_std,47,0.002203248631074281
+Hybrid Ridge 100,2,local_dark_fraction,47,-0.0006452766113483055
+Hybrid RF,2,rel_std,47,1.6580766144080883e-05
+Hybrid RF,2,rel_p10,47,0.0014089153518102582
+Hybrid RF,2,rel_iqr,47,-0.0012853341950971875
+Hybrid RF,2,dark_fraction_50,47,0.002712425540748145
+Hybrid RF,2,block_std,47,-0.010712859089405627
+Hybrid RF,2,dark_block_fraction_80,47,0.01292295633264158
+Hybrid RF,2,local_residual_std,47,0.008441740581885931
+Hybrid RF,2,local_dark_fraction,47,0.009198466924024068
+EL only RF,3,rel_std,47,0.01310983749573802
+EL only RF,3,rel_p10,47,0.06040379872434423
+EL only RF,3,rel_iqr,47,0.0357855031229999
+EL only RF,3,dark_fraction_50,47,0.08931397011958164
+EL only RF,3,block_std,47,0.07706548495996846
+EL only RF,3,dark_block_fraction_80,47,-0.014667446507452372
+EL only RF,3,local_residual_std,47,0.07331758825279036
+EL only RF,3,local_dark_fraction,47,0.08060800219832387
+Hybrid Ridge 10,3,rel_std,47,0.17656089630181032
+Hybrid Ridge 10,3,rel_p10,47,0.009820213850027827
+Hybrid Ridge 10,3,rel_iqr,47,0.10291662069082999
+Hybrid Ridge 10,3,dark_fraction_50,47,-0.0018591567808353832
+Hybrid Ridge 10,3,block_std,47,0.03935561066449915
+Hybrid Ridge 10,3,dark_block_fraction_80,47,0.03615145093766912
+Hybrid Ridge 10,3,local_residual_std,47,0.0034517426617253003
+Hybrid Ridge 10,3,local_dark_fraction,47,0.004151665328228811
+Hybrid Ridge 100,3,rel_std,47,0.016616449604154697
+Hybrid Ridge 100,3,rel_p10,47,-0.0029010085902718835
+Hybrid Ridge 100,3,rel_iqr,47,-0.002844634736217433
+Hybrid Ridge 100,3,dark_fraction_50,47,0.00048824866284390145
+Hybrid Ridge 100,3,block_std,47,0.013414890033640783
+Hybrid Ridge 100,3,dark_block_fraction_80,47,0.0022795641572960837
+Hybrid Ridge 100,3,local_residual_std,47,-0.002661651493008732
+Hybrid Ridge 100,3,local_dark_fraction,47,-0.0005197419974151823
+Hybrid RF,3,rel_std,47,0.012576162437580606
+Hybrid RF,3,rel_p10,47,0.020212356796451975
+Hybrid RF,3,rel_iqr,47,-0.0006419476211076483
+Hybrid RF,3,dark_fraction_50,47,0.006168104619698661
+Hybrid RF,3,block_std,47,0.01138038542318421
+Hybrid RF,3,dark_block_fraction_80,47,0.04144362357813537
+Hybrid RF,3,local_residual_std,47,0.02070366422980747
+Hybrid RF,3,local_dark_fraction,47,0.09352547996759586
+EL only RF,4,rel_std,46,0.007860592959756427
+EL only RF,4,rel_p10,46,0.035067532838699816
+EL only RF,4,rel_iqr,46,0.06928579878829505
+EL only RF,4,dark_fraction_50,46,0.09879922042002999
+EL only RF,4,block_std,46,0.10771528920166121
+EL only RF,4,dark_block_fraction_80,46,0.0077317980032099165
+EL only RF,4,local_residual_std,46,0.11784621679165776
+EL only RF,4,local_dark_fraction,46,0.09886386185304145
+Hybrid Ridge 10,4,rel_std,46,0.0934158426452527
+Hybrid Ridge 10,4,rel_p10,46,0.027132681383466105
+Hybrid Ridge 10,4,rel_iqr,46,0.06538877003434114
+Hybrid Ridge 10,4,dark_fraction_50,46,0.017406242034653373
+Hybrid Ridge 10,4,block_std,46,0.0018566386208311511
+Hybrid Ridge 10,4,dark_block_fraction_80,46,0.025527207090618467
+Hybrid Ridge 10,4,local_residual_std,46,0.01062268354806123
+Hybrid Ridge 10,4,local_dark_fraction,46,0.029564112487159067
+Hybrid Ridge 100,4,rel_std,46,0.003657262689092354
+Hybrid Ridge 100,4,rel_p10,46,-0.0008999186241631166
+Hybrid Ridge 100,4,rel_iqr,46,-0.0006408830002223934
+Hybrid Ridge 100,4,dark_fraction_50,46,-0.002834870045690503
+Hybrid Ridge 100,4,block_std,46,-0.004803964062058082
+Hybrid Ridge 100,4,dark_block_fraction_80,46,-0.0006092014001986071
+Hybrid Ridge 100,4,local_residual_std,46,0.00516426350990367
+Hybrid Ridge 100,4,local_dark_fraction,46,0.012371562189540053
+Hybrid RF,4,rel_std,46,-0.0023510779087116407
+Hybrid RF,4,rel_p10,46,0.0017444811822302023
+Hybrid RF,4,rel_iqr,46,-0.008609905664015746
+Hybrid RF,4,dark_fraction_50,46,-0.0027884034743405686
+Hybrid RF,4,block_std,46,0.0076406790861605345
+Hybrid RF,4,dark_block_fraction_80,46,0.002758105974492782
+Hybrid RF,4,local_residual_std,46,0.0001667040280018059
+Hybrid RF,4,local_dark_fraction,46,0.030430834955465218
+EL only RF,5,rel_std,46,-0.005429808094358349
+EL only RF,5,rel_p10,46,0.01569759025154109
+EL only RF,5,rel_iqr,46,0.07725961408841539
+EL only RF,5,dark_fraction_50,46,0.22035293112965637
+EL only RF,5,block_std,46,-0.0013381023918889318
+EL only RF,5,dark_block_fraction_80,46,0.007946470232867445
+EL only RF,5,local_residual_std,46,0.10863567119050085
+EL only RF,5,local_dark_fraction,46,0.08659761795022278
+Hybrid Ridge 10,5,rel_std,46,0.07743449373658877
+Hybrid Ridge 10,5,rel_p10,46,0.015287472486022684
+Hybrid Ridge 10,5,rel_iqr,46,0.04281228229343678
+Hybrid Ridge 10,5,dark_fraction_50,46,-0.01236542427250286
+Hybrid Ridge 10,5,block_std,46,0.021840411954902536
+Hybrid Ridge 10,5,dark_block_fraction_80,46,-0.0033992232551723345
+Hybrid Ridge 10,5,local_residual_std,46,0.021241274283758306
+Hybrid Ridge 10,5,local_dark_fraction,46,0.026569799415506856
+Hybrid Ridge 100,5,rel_std,46,0.01842025453012993
+Hybrid Ridge 100,5,rel_p10,46,-0.005314037237878051
+Hybrid Ridge 100,5,rel_iqr,46,-0.001429045827783318
+Hybrid Ridge 100,5,dark_fraction_50,46,-0.006712127702354992
+Hybrid Ridge 100,5,block_std,46,0.008789995650720688
+Hybrid Ridge 100,5,dark_block_fraction_80,46,-0.008386269444460276
+Hybrid Ridge 100,5,local_residual_std,46,0.010038502147134643
+Hybrid Ridge 100,5,local_dark_fraction,46,0.012437672905171074
+Hybrid RF,5,rel_std,46,-0.0038348240218355895
+Hybrid RF,5,rel_p10,46,0.007377672604878344
+Hybrid RF,5,rel_iqr,46,-0.007813402396176339
+Hybrid RF,5,dark_fraction_50,46,0.007677004344618529
+Hybrid RF,5,block_std,46,-0.02925514290096748
+Hybrid RF,5,dark_block_fraction_80,46,-0.001312334585095859
+Hybrid RF,5,local_residual_std,46,-0.016916965325056287
+Hybrid RF,5,local_dark_fraction,46,0.0009985982958872555

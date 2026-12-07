@@ -1,0 +1,11 @@
+Python 3.13.5 | Gradio 6.5.1
+Prediction request received
+Reading high-current TIFF...
+Reading low-current TIFF...
+Running model prediction...
+Prediction completed in 0.83 s
+### Estimated apparent power loss: 0.573%
+Primary grouped CV: MAE 0.604 percentage points; R² 0.502. This is not an individual prediction interval. Negative estimates indicate apparent power gain relative to reference.
+
+No automated screening flags; visually check both crop previews.
+Previews: (1200, 633), (1200, 633); features: (8, 4)

@@ -1,0 +1,8 @@
+name: pv-project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.5
+  - pip
+  - pip:
+      - -r requirements.txt
